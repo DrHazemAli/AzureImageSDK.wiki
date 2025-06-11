@@ -16,18 +16,18 @@ AzureImage SDK is a .NET library that enables developers to easily integrate Azu
 
 ## Quick Links
 
-- [Getting Started](Getting-Started/Installation.md)
-- [Quick Start Guide](Getting-Started/Quick-Start.md)
-- [API Reference](API-Reference/IAzureImageClient.md)
-- [Examples](Examples/Basic-Usage.md)
-- [Image Captioning](Features/Image-Captioning.md)
-- [Release Notes](Release-Notes/Changelog.md)
-- [Utilities](Utilities/AspectRatioConverter.md)
+- [Getting Started](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Getting-Started/Installation.md)
+- [Quick Start Guide](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Getting-Started/Quick-Start.md)
+- [API Reference](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/API-Reference/IAzureImageClient.md)
+- [Examples](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Examples/Basic-Usage.md)
+- [Image Captioning](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Features/Image-Captioning.md)
+- [Release Notes](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Release-Notes/Changelog.md)
+- [Utilities](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Utilities/AspectRatioConverter.md)
 
 ## Supported Models
 
-- [StableImageUltra](Models/StableImageUltra/Overview.md)
-- [StableImageCore](Models/StableImageCore/Overview.md)
+- [StableImageUltra](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/StableImageUltra/Overview.md)
+- [StableImageCore](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/StableImageCore/Overview.md)
 
 ## Installation
 
