@@ -1,5 +1,3 @@
-# AzureImage SDK Documentation
-
 Welcome to the AzureImage SDK documentation! This SDK provides a simple and efficient way to interact with Azure AI Foundry's image generation and manipulation services.
 
 ## Overview
