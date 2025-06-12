@@ -28,6 +28,8 @@ AzureImage SDK is a .NET library that enables developers to easily integrate Azu
 
 - [StableImageUltra](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/StableImageUltra/Overview.md)
 - [StableImageCore](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/StableImageCore/Overview.md)
+- [GPT-Image-1](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/GPT-Image-1/Overview.md)
+- [DALL-E 3](https://github.com/DrHazemAli/AzureImageSDK/tree/main/wiki/Models/DALL-E-3/Overview.md)
 
 ## Installation
 
